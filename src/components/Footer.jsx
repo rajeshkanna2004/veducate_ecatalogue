@@ -1,5 +1,6 @@
 import { motion, useInView } from 'framer-motion'
 import { useRef } from 'react'
+import { assetUrl } from '../utils/assets'
 
 export default function Footer() {
   const ref = useRef(null)
@@ -18,7 +19,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="max-w-[280px]">
             <a href="#" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }) }} className="inline-flex mb-4">
-              <img src="/assets/logo.png" alt="Veducate" className="h-7 w-auto object-contain brightness-110" />
+              <img src={assetUrl('assets/logo.png')} alt="Veducate" className="h-7 w-auto object-contain brightness-110" />
             </a>
             <p className="text-[13px] text-white/25 leading-[1.8]">Transforming traditional education into an outcome-driven placement ecosystem.</p>
           </div>

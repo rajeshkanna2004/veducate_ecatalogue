@@ -1,5 +1,6 @@
 import { useRef } from 'react'
 import { motion, useScroll, useTransform } from 'framer-motion'
+import { assetUrl } from '../utils/assets'
 
 export default function Hero() {
   const ref = useRef(null)
@@ -25,9 +26,9 @@ export default function Hero() {
           key="hero-video-7"
           autoPlay muted loop playsInline
           className="video-bg"
-          poster="/assets/7th image.png"
+          poster={assetUrl('assets/7th image.png')}
         >
-          <source src="/assets/hero-video-7.mp4" type="video/mp4" />
+          <source src={assetUrl('assets/hero-video-7.mp4')} type="video/mp4" />
         </video>
         <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black z-[1]" />
         <div className="absolute inset-0 bg-gradient-to-br from-accent-blue/8 via-transparent to-accent-purple/8 z-[2]" />

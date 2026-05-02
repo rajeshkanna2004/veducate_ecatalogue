@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
+import { assetUrl } from '../utils/assets'
 
 export default function IntroScene() {
   const [showCopy, setShowCopy] = useState(false)
@@ -26,11 +27,11 @@ export default function IntroScene() {
           muted
           playsInline
           className="video-bg"
-          poster="/assets/6th image.png"
+          poster={assetUrl('assets/6th image.png')}
           onTimeUpdate={handleTimeUpdate}
           onEnded={handleEnded}
         >
-          <source src="/assets/6th intro video.mp4" type="video/mp4" />
+          <source src={assetUrl('assets/6th intro video.mp4')} type="video/mp4" />
         </video>
         <div className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/30 to-black/85 z-[1]" />
         <div className="absolute inset-0 bg-gradient-to-r from-black/25 via-transparent to-black/20 z-[2]" />

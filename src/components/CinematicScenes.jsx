@@ -1,5 +1,6 @@
 import { useRef } from 'react'
 import { motion, useScroll, useTransform, useInView } from 'framer-motion'
+import { assetUrl } from '../utils/assets'
 
 /* ─── Individual Scene Component ─── */
 function Scene({ id, media, overlay, text, subtext, align = 'center', theme = 'dark', index }) {
@@ -102,7 +103,7 @@ export default function CinematicScenes() {
   const scenes = [
     {
       id: 'scene-1',
-      media: '/assets/11th-scene-image.png',
+      media: assetUrl('assets/11th-scene-image.png'),
       text: 'Academically qualified.\nIndustry unready.',
       subtext: 'But is traditional learning enough to get them hired?',
       overlay: 'bg-gradient-to-b from-black/50 via-black/30 to-black/70',
@@ -111,7 +112,7 @@ export default function CinematicScenes() {
     },
     {
       id: 'scene-2',
-      media: '/assets/12th-scene-image.png',
+      media: assetUrl('assets/12th-scene-image.png'),
       text: 'But learning alone\nisn\'t enough.',
       subtext: 'They need platforms that challenge, engage, and push boundaries.',
       overlay: 'bg-gradient-to-b from-black/60 via-black/40 to-black/80',
@@ -120,7 +121,7 @@ export default function CinematicScenes() {
     },
     {
       id: 'scene-3',
-      media: '/assets/13th-scene-image.png',
+      media: assetUrl('assets/13th-scene-image.png'),
       text: 'Skills are built\nthrough practice.',
       subtext: 'AI-powered coding, analytics, and real-time feedback.',
       overlay: 'bg-gradient-to-b from-black/70 via-black/50 to-black/80',
@@ -129,7 +130,7 @@ export default function CinematicScenes() {
     },
     {
       id: 'scene-4',
-      media: '/assets/3rd video.mp4',
+      media: assetUrl('assets/3rd video.mp4'),
       text: 'Understanding comes\nfrom experience.',
       subtext: 'Immersive VR that brings engineering to life.',
       overlay: 'bg-gradient-to-b from-black/50 via-black/30 to-black/70',
@@ -138,7 +139,7 @@ export default function CinematicScenes() {
     },
     {
       id: 'scene-5',
-      media: '/assets/4 th video.mp4',
+      media: assetUrl('assets/4 th video.mp4'),
       text: 'Explore engineering\nlike never before.',
       subtext: 'From jet engines to transformers — interact with what you study.',
       overlay: 'bg-gradient-to-b from-black/50 via-black/20 to-black/70',
@@ -147,7 +148,7 @@ export default function CinematicScenes() {
     },
     {
       id: 'scene-6',
-      media: '/assets/5th video.mp4',
+      media: assetUrl('assets/5th video.mp4'),
       text: 'Track progress.\nMeasure outcomes.',
       subtext: 'Dashboards that reveal every student\'s journey.',
       overlay: 'bg-gradient-to-b from-black/60 via-black/40 to-black/80',
@@ -156,7 +157,7 @@ export default function CinematicScenes() {
     },
     {
       id: 'scene-7',
-      media: '/assets/2nd video.mp4',
+      media: assetUrl('assets/2nd video.mp4'),
       text: 'More skills.\nMore placements.\nReal impact.',
       subtext: 'From campus to career - the Veducate way.',
       overlay: 'bg-gradient-to-b from-black/50 via-black/30 to-black/70',

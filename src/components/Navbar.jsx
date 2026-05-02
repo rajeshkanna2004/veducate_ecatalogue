@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
+import { assetUrl } from '../utils/assets'
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
@@ -38,7 +39,7 @@ export default function Navbar() {
       >
         <div className="w-full px-6 relative h-16 md:h-18">
           <a href="#" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }) }} className="absolute left-6 top-1/2 -translate-y-1/2 flex items-center">
-            <img src="/assets/logo.png" alt="Veducate" className="h-24 w-auto object-contain brightness-110" />
+            <img src={assetUrl('assets/logo.png')} alt="Veducate" className="h-24 w-auto object-contain brightness-110" />
           </a>
 
           <div className="hidden md:flex items-center gap-12 absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">

@@ -1,5 +1,6 @@
 import { useRef } from 'react'
 import { motion, useInView, useScroll, useTransform } from 'framer-motion'
+import { assetUrl } from '../utils/assets'
 
 export default function FinalCTA() {
   const ref = useRef(null)
@@ -19,7 +20,7 @@ export default function FinalCTA() {
     <section ref={ref} className="relative min-h-[80vh] flex items-center justify-center overflow-hidden">
       <motion.div style={{ scale: bgScale }} className="absolute inset-0 z-0">
         <img
-          src="/assets/8th image.png"
+          src={assetUrl('assets/8th image.png')}
           alt="Success"
           className="w-full h-full object-cover"
         />
