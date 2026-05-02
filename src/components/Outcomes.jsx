@@ -93,7 +93,7 @@ export default function Outcomes() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="w-full mb-14 flex justify-center"
         >
-          <p className="max-w-[26ch] text-center text-[clamp(18px,2vw,22px)] font-medium text-white/55 leading-[1.45]">
+          <p className="max-w-[18ch] text-center [text-wrap:balance] text-[clamp(18px,2vw,22px)] font-medium text-white/55 leading-[1.45]">
             We don't promise transformation. We measure it.
           </p>
         </motion.div>

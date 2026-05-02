@@ -46,7 +46,7 @@ export default function FinalCTA() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="w-full mb-8 flex justify-center"
         >
-          <p className="max-w-[24ch] text-center text-[clamp(18px,2vw,22px)] font-medium text-white/55 leading-[1.45]">
+          <p className="max-w-[18ch] text-center [text-wrap:balance] text-[clamp(18px,2vw,22px)] font-medium text-white/55 leading-[1.45]">
             Start with a pilot. See real results.
           </p>
         </motion.div>
